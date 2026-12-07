@@ -290,7 +290,7 @@ Kuldeep Soni publishes repositories under the GitHub username justkuldeep, inclu
 
 <!-- id: certifications | type: certification | topic: certifications -->
 
-Kuldeep Soni holds six certifications. Three are Credly badges: "Building RAG Apps Using MongoDB" from MongoDB (https://www.credly.com/earner/earned/badge/dba36175-9cb2-4c53-8a32-66444638aebd), "MongoDB Overview: Core Concepts and Architecture" from MongoDB (https://www.credly.com/earner/earned/badge/5a58d878-dc5c-4b9b-a6ee-1644833e7394) and "Amazon Web Services Training and Certification" from Amazon Web Services (https://www.credly.com/badges/dc4a6eda-f580-4880-88e7-bb614d890606/). He also holds the "MERN Stack Bootcamp" certificate from GeeksforGeeks (https://media.geeksforgeeks.org/courses/certificates/621baade5cb0bd2de511affefa4ba6f4.pdf) and two Scaler certificates: "Data Structure in C++" and "C++ Course: Learn the Essentials".
+Kuldeep Soni holds seven certifications. Three are Credly badges: "Building RAG Apps Using MongoDB" from MongoDB (https://www.credly.com/earner/earned/badge/dba36175-9cb2-4c53-8a32-66444638aebd), "MongoDB Overview: Core Concepts and Architecture" from MongoDB (https://www.credly.com/earner/earned/badge/5a58d878-dc5c-4b9b-a6ee-1644833e7394) and "Amazon Web Services Training and Certification" from Amazon Web Services (https://www.credly.com/badges/dc4a6eda-f580-4880-88e7-bb614d890606/). He also holds the "MERN Stack Bootcamp" certificate from GeeksforGeeks (https://media.geeksforgeeks.org/courses/certificates/621baade5cb0bd2de511affefa4ba6f4.pdf) and two Scaler certificates: "Data Structure in C++" and "C++ Course: Learn the Essentials". His most recent certification, earned in December 2026, is the "AI Fluency: Framework & Foundations" certificate from Anthropic Academy (verify at https://academy.claude.com/verify/61b3893a42d245ee17447df88c85faba). The course teaches the 4D AI Fluency Framework (Delegation, Description, Discernment and Diligence), a structured approach to working with AI systems effectively, ethically and safely.
 
 ## Kuldeep Soni: Writing and Articles
 
@@ -458,7 +458,7 @@ Kuldeep Soni's latest reported CGPA is 7.7 in his B.Tech program at IIST, Indore
 
 <!-- id: faq_certifications | type: faq -->
 
-Kuldeep Soni holds six certifications. Three are Credly badges: "Building RAG Apps Using MongoDB" and "MongoDB Overview: Core Concepts and Architecture" from MongoDB, and "Amazon Web Services Training and Certification" from Amazon Web Services. He also holds the "MERN Stack Bootcamp" certificate from GeeksforGeeks and two Scaler certificates, "Data Structure in C++" and "C++ Course: Learn the Essentials".
+Kuldeep Soni holds seven certifications. Three are Credly badges: "Building RAG Apps Using MongoDB" and "MongoDB Overview: Core Concepts and Architecture" from MongoDB, and "Amazon Web Services Training and Certification" from Amazon Web Services. He also holds the "MERN Stack Bootcamp" certificate from GeeksforGeeks and two Scaler certificates, "Data Structure in C++" and "C++ Course: Learn the Essentials". He also completed the "AI Fluency: Framework & Foundations" certificate from Anthropic Academy in December 2026, which covers the 4D AI Fluency Framework (Delegation, Description, Discernment and Diligence). It can be verified at https://academy.claude.com/verify/61b3893a42d245ee17447df88c85faba.
 
 ## FAQ: Are Kuldeep's projects live or deployed?
 
