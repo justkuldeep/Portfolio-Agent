@@ -9,7 +9,7 @@ React ChatWidget ──POST /ask──▶ FastAPI ──embed query──▶ Gem
                                    └──── context + question ──▶ Gemini LLM ──▶ answer + sources
 ```
 
-Why Gemini embeddings (not Sentence Transformers)? They keep the backend small enough for a free 512 MB host. PyTorch alone would use most of that. The index is tiny (55 chunks), so it is rebuilt automatically at startup whenever the KB file changes.
+Why Gemini embeddings (not Sentence Transformers)? They keep the backend small enough for a free 512 MB host. PyTorch alone would use most of that. The index is tiny (90 chunks), so it is rebuilt automatically at startup whenever the KB file changes.
 
 ## Run locally
 
@@ -18,7 +18,7 @@ cd backend
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env                                   # add your GEMINI_API_KEY
-python -m scripts.ingest                 
+python -m scripts.ingest
 uvicorn app.main:app --reload
 ```
 
@@ -31,13 +31,31 @@ curl -X POST http://localhost:8000/ask -H "Content-Type: application/json" \
 
 Or open http://localhost:8000/docs.
 
+## Streaming answers
+
+Send the same POST body with `Accept: text/event-stream` to receive Server-Sent Events.
+Without that header, `/ask` returns the usual JSON answer and sources.
+
+```bash
+curl -N http://localhost:8000/ask -H "Content-Type: application/json" \
+  -H "Accept: text/event-stream" -d '{"question":"Who is Nova?"}'
+```
+
+The optional `status` events report `stage` as `searching` before retrieval and
+`preparing` once the passages are ready. Keep these out of the answer and history.
+Append each `delta` event's JSON `text` field as it arrives, preserving spaces.
+The final `done` event contains `sources`. Treat an `error` event or a connection
+that closes before `done` as an incomplete answer. Only save completed answers
+to conversation history. Run the offline tests from `backend` with
+`python -m unittest discover -s tests`.
+
 ## Check retrieval quality
 
 ```bash
 python -m scripts.eval_retrieval
 ```
 
-This runs the 20 questions in `eval/questions.json` and reports hit@5 and MRR, and lists misses. It makes no LLM calls (only embedding calls), so it is cheap. Run it after every KB edit. Add new questions whenever a real visitor question gets a bad answer. If a question misses, fix the chunk (add the missing keywords or a FAQ entry), not the code.
+This runs the 30 questions in `eval/questions.json` and reports hit@5 and MRR, and lists misses. It makes no LLM calls (only embedding calls), so it is cheap. Run it after every KB edit. Add new questions whenever a real visitor question gets a bad answer. If a question misses, fix the chunk (add the missing keywords or a FAQ entry), not the code.
 
 ## Manual tests worth trying
 
@@ -59,7 +77,7 @@ Put this whole folder in one repo (`backend/`, `frontend/`, `render.yaml`, `READ
 2. Set the secrets when prompted:
    - `GEMINI_API_KEY`: your key
    - `ALLOWED_ORIGINS`: your portfolio origin(s), comma-separated, **no trailing slash**, e.g. `https://kuldeep-soni-showcase.vercel.app`
-3. Open `https://<service>.onrender.com/health`. You should see `{"status":"ok","chunks":56}`.
+3. Open `https://<service>.onrender.com/health`. You should see `{"status":"ok","chunks":90}`.
 
 Free-tier behaviour to expect: the service sleeps after 15 minutes without traffic and takes about a minute to wake; its disk is wiped on every restart, so the index is rebuilt at startup (two embedding calls, a few seconds). The widget pings `/health` when your page loads to wake it early. To keep it always awake, point a free pinger (e.g. cron-job.org) at `/health` every 10 minutes, or use a paid instance.
 
@@ -89,6 +107,28 @@ Open the live portfolio, open the chat, ask "Is SAISA deployed?" and check the a
 | Widget calls `localhost:8000` in production | The Vercel env var is missing or you didn't redeploy after adding it.                                                           |
 | Mixed-content / blocked request               | The API URL must be `https://` (Render provides this).                                                                        |
 
+## Offline preview in the portfolio
+
+The React drawer includes a static copy of the public knowledge base. Once the page loads,
+the browser can answer locally while the API wakes up or is unavailable. It also falls
+back after a rate limit, timeout or interrupted stream. Saved answers show their sources.
+The last three exchanges stay in memory and provide context for subsequent live requests.
+A fresh page load still requires the website to be reachable.
+
+After editing the public Markdown or featured order, run the following from `backend`
+with the Python environment activated. Adjust the output directory if the portfolio
+checkout is elsewhere.
+
+```sh
+python -m scripts.export_preview ../../portfolio-react/src/data
+cd ../../portfolio-react
+node --test src/components/offlineAnswer.test.js
+npm run build
+```
+
+Include `src/data/novaPreview.json` in the frontend deployment. All exported text is
+publicly readable. A backend redeploy alone cannot refresh the bundled copy.
+
 ## Updating the knowledge base
 
 Edit `backend/data/kuldeep_portfolio_knowledge_base_v2.md`, keep one idea per `##` chunk with its metadata comment, update the `Last updated` date, run the eval, and redeploy. The index rebuilds itself because the collection name includes a hash of the file. Update the `time_sensitive` chunks (availability, internship status) first.
@@ -113,7 +153,6 @@ Edit `backend/data/kuldeep_portfolio_knowledge_base_v2.md`, keep one idea per `#
 
 ## Ideas for next steps
 
-1. Stream answers (Server-Sent Events) for a faster-feeling chat.
-2. Log questions and the retrieved chunk ids (without personal data) to find gaps in the KB.
-3. Add LangSmith tracing or an LLM-as-judge faithfulness check. This fits your evaluation roadmap.
-4. Add a reranker or hybrid keyword and vector search if the eval shows misses on exact terms.
+1. Log questions and the retrieved chunk ids (without personal data) to find gaps in the KB.
+2. Add LangSmith tracing or an LLM-as-judge faithfulness check. This fits your evaluation roadmap.
+3. Add a reranker or hybrid keyword and vector search if the eval shows misses on exact terms.

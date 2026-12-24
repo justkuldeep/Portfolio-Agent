@@ -12,7 +12,7 @@ from pathlib import Path
 META_RE = re.compile(r"<!--\s*(.*?)\s*-->", re.S)
 # Trailing "---" separators or a "# " top-level heading (e.g. "# FAQ") end a chunk.
 TAIL_RE = re.compile(r"(?m)^(?:---\s*|# .*)$")
-METADATA_KEYS = ("type", "project", "topic", "status", "time_sensitive")
+METADATA_KEYS = ("type", "project", "topic", "status", "time_sensitive", "summary")
 
 
 @dataclass

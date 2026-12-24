@@ -30,7 +30,7 @@ def embed(texts: list[str], task_type: str) -> list[list[float]]:
     return vectors
 
 
-def generate(system: str, history: list[dict], user_message: str) -> str:
+def _generation_args(system: str, history: list[dict], user_message: str) -> dict:
     contents = [
         types.Content(
             role="user" if m["role"] == "user" else "model",
@@ -41,7 +41,7 @@ def generate(system: str, history: list[dict], user_message: str) -> str:
     contents.append(
         types.Content(role="user", parts=[types.Part.from_text(text=user_message)])
     )
-    resp = _client().models.generate_content(
+    return dict(
         model=get_settings().gemini_model,
         contents=contents,
         config=types.GenerateContentConfig(
@@ -50,4 +50,15 @@ def generate(system: str, history: list[dict], user_message: str) -> str:
             max_output_tokens=1024,
         ),
     )
+
+
+def generate(system: str, history: list[dict], user_message: str) -> str:
+    resp = _client().models.generate_content(**_generation_args(system, history, user_message))
     return (resp.text or "").strip()
+
+
+def generate_stream(system: str, history: list[dict], user_message: str):
+    args = _generation_args(system, history, user_message)
+    for chunk in _client().models.generate_content_stream(**args):
+        if chunk.text:
+            yield chunk.text

@@ -147,5 +147,53 @@
       "faq_best_project",
       "projects_overview"
     ]
+  },
+  {
+    "question": "What is Scibble and what did Kuldeep build it with?",
+    "expected_ids": [
+      "project_scibble"
+    ]
+  },
+  {
+    "question": "How does Scibble catch players up when they join halfway through a drawing?",
+    "expected_ids": [
+      "project_scibble"
+    ]
+  },
+  {
+    "question": "Which project uses Socket.IO for multiplayer scoring and reconnection?",
+    "expected_ids": [
+      "project_scibble"
+    ]
+  },
+  {
+    "question": "What is Muse and what technologies did Kuldeep use?",
+    "expected_ids": [
+      "project_muse"
+    ]
+  },
+  {
+    "question": "How does Muse protect private vision board photos?",
+    "expected_ids": [
+      "project_muse"
+    ]
+  },
+  {
+    "question": "Which habit tracker turns focus sessions into trees?",
+    "expected_ids": [
+      "project_muse"
+    ]
+  },
+  {
+    "question": "Explain me his 5 projects",
+    "expected_ids": [
+      "project_scibble"
+    ]
+  },
+  {
+    "question": "Walk me through his latest work",
+    "expected_ids": [
+      "project_scibble"
+    ]
   }
 ]
