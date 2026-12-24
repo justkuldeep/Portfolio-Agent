@@ -55,7 +55,7 @@ to conversation history. Run the offline tests from `backend` with
 python -m scripts.eval_retrieval
 ```
 
-This runs the 30 questions in `eval/questions.json` and reports hit@5 and MRR, and lists misses. It makes no LLM calls (only embedding calls), so it is cheap. Run it after every KB edit. Add new questions whenever a real visitor question gets a bad answer. If a question misses, fix the chunk (add the missing keywords or a FAQ entry), not the code.
+This runs the cases in `eval/questions.json` and reports hit@5, mean reciprocal rank (MRR) and misses. It evaluates retrieval, including curated project selection, without generating answers. Run it after knowledge base edits and add new cases for questions that visitors struggle with. Record the dataset and index version with each score. Nova's historical 0.95 MRR belongs to an earlier 56-section index.
 
 ## Manual tests worth trying
 

@@ -33,10 +33,23 @@ class Selection:
 
 
 def select_projects(question: str, history: list[dict]) -> Selection:
-    q = re.sub(r"[^a-z0-9]+", " ", question.lower()).strip()
+    q = re.sub(r"[^a-z0-9]+", " ", question.lower().replace("é", "e")).strip()
     q = re.sub(r"^(?:(?:hey|hello|hi) )?nova ", "", q)
+    # Pin the evidence for download links and project-specific measurements.
+    if re.search(r"\b(resume|cv|curriculum vitae)\b", q) and not re.search(
+        r"\b(resume chat|resume the|resume live|resume game)\b", q
+    ):
+        return Selection(("faq_resume", "resume_status"))
+    if re.search(r"\b(mrr|mean reciprocal rank)\b", q):
+        if "youtube" in q or "you tube" in q:
+            return Selection(("project_youtube_rag_data_eval",))
+        return Selection(("project_nova_safeguards_eval",))
+    if re.search(r"\bprojects\b", q) and re.search(r"\b(deployed|live|hosted)\b", q) and not NAMED.search(q):
+        return Selection(("faq_deployed",))
     if NAMED.search(q):
         return Selection()
+    if re.search(r"\bdocker\b", q) and not re.search(r"\bprojects?\b", q):
+        return Selection(("skills_frameworks_tools",))
     ai = re.search(r"\b(ai|ml|aiml|genai|rag|llms?|machine learning|artificial intelligence)\b", q)
     web = re.search(r"\b(full ?stack|web(?:site|dev)?s?|front ?end|back ?end)\b", q)
     projects = re.search(

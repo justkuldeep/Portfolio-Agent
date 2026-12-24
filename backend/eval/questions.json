@@ -195,5 +195,65 @@
     "expected_ids": [
       "project_scibble"
     ]
+  },
+  {
+    "question": "Can I download his resume?",
+    "expected_ids": [
+      "faq_resume",
+      "resume_status"
+    ]
+  },
+  {
+    "question": "Please share Kuldeep's CV",
+    "expected_ids": [
+      "faq_resume",
+      "resume_status"
+    ]
+  },
+  {
+    "question": "Where is his r\u00e9sum\u00e9 PDF?",
+    "expected_ids": [
+      "faq_resume",
+      "resume_status"
+    ]
+  },
+  {
+    "question": "Which project achieved 0.95 MRR?",
+    "expected_ids": [
+      "project_nova_safeguards_eval"
+    ]
+  },
+  {
+    "question": "What was the YouTube RAG Agent's MRR?",
+    "expected_ids": [
+      "project_youtube_rag_data_eval"
+    ]
+  },
+  {
+    "question": "What are his best full-stack projects?",
+    "expected_ids": [
+      "project_scibble",
+      "project_muse"
+    ]
+  },
+  {
+    "question": "Which projects demonstrate his AI/ML skills?",
+    "expected_ids": [
+      "project_youtube_rag_overview",
+      "project_nova_overview"
+    ]
+  },
+  {
+    "question": "Which of his projects are deployed?",
+    "expected_ids": [
+      "faq_deployed"
+    ]
+  },
+  {
+    "question": "What is Mentora?",
+    "expected_ids": [
+      "project_build_to_learn_overview",
+      "project_build_to_learn_architecture"
+    ]
   }
 ]

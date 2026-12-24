@@ -14,7 +14,7 @@ Last updated: 2026-12-25
 
 <!-- id: profile_summary | type: profile | topic: about -->
 
-Kuldeep Soni is a final-year B.Tech student in Artificial Intelligence and Machine Learning at Indore Institute of Science & Technology (IIST), Indore, Madhya Pradesh, India, graduating in June 2027. He builds practical AI systems in Python, with a focus on Retrieval-Augmented Generation (RAG), Generative AI and full-stack web development. His featured AI/ML projects are the YouTube RAG Agent and Portfolio Agent (Nova). His featured web applications are Scibble, a multiplayer drawing game, and Muse, a personal habit planner. He is seeking AI/ML internships and AI Engineer roles.
+Kuldeep Soni is a final-year B.Tech student in Artificial Intelligence and Machine Learning at IIST Indore, expecting to graduate in June 2027. He builds full-stack applications and AI tools. His latest projects are Scibble, Muse, his Portfolio with Nova and the YouTube RAG Agent. For web development, Scibble shows real-time collaboration and Muse shows how he handles private user data. For AI/ML, the YouTube RAG Agent and Nova demonstrate retrieval, evaluation and grounded question answering.
 
 ## Kuldeep Soni: Contact Details and Online Links
 
@@ -26,7 +26,7 @@ Kuldeep Soni can be reached by email at kuldeepsoni.dev@gmail.com. His portfolio
 
 <!-- id: availability_status | type: profile | topic: availability | time_sensitive: true -->
 
-As of November 2026, Kuldeep Soni is open to opportunities and is actively looking for AI/ML internships and AI Engineer roles. His expected graduation date is June 2027. He is based in Indore, Madhya Pradesh. His stipend expectations, notice period and exact start date are not shared publicly; recruiters can ask him directly at kuldeepsoni.dev@gmail.com.
+As of December 2026, Kuldeep Soni is open to opportunities and is actively looking for AI/ML internships and AI Engineer roles. His expected graduation date is June 2027. He is based in Indore, Madhya Pradesh. His stipend expectations, notice period and exact start date are not shared publicly; recruiters can ask him directly at kuldeepsoni.dev@gmail.com.
 
 ## Kuldeep Soni: Work Location, Remote Preference and Languages
 
@@ -34,23 +34,23 @@ As of November 2026, Kuldeep Soni is open to opportunities and is actively looki
 
 Kuldeep Soni's preferred work locations are Indore, Pune, Ahmedabad and Gurgaon. He is also happy to work remotely. He speaks English and Hindi.
 
-## Kuldeep Soni: Resume
+## Kuldeep Soni: Download resume or CV
 
 <!-- id: resume_status | type: profile | topic: resume | time_sensitive: true -->
 
-As of November 2026, Kuldeep Soni is preparing his resume and it is not yet available to download. In the meantime, his portfolio (https://kuldeep-soni.vercel.app/), GitHub (https://github.com/justkuldeep) and LinkedIn (https://www.linkedin.com/in/justkuldeep/) show his projects and background, and he can send details by email at kuldeepsoni.dev@gmail.com.
+Kuldeep Soni's resume (CV) is available as a PDF. Download it directly at https://kuldeep-soni.vercel.app/assets/resume/Kuldeep_Soni_Resume.pdf or select Download Resume in the navigation at https://kuldeep-soni.vercel.app/. For additional project details, contact kuldeepsoni.dev@gmail.com.
 
 ## Kuldeep Soni: His Story
 
 <!-- id: story | type: profile | topic: story -->
 
-Kuldeep Soni completed his schooling at Padmaja Higher Secondary School in Dewas, Madhya Pradesh, scoring 91% in Class 10 (2020) and 86.2% in Class 12 (2022), and received the Madhya Pradesh State Government Scholarship for academic excellence. In 2023 he began a B.Tech in Artificial Intelligence and Machine Learning at IIST, Indore, and he is now in his final year. His projects follow real problems. SAISA grew out of gaps he saw in his college's ERP and student diary system, where resolving attendance issues was difficult. The YouTube RAG Agent lets people ask questions about a video instead of scrubbing through it. Nova lets visitors ask his portfolio questions directly. He keeps up with new AI tools daily, was selected as an early Builder at adversal.ai, and learns by building practical projects. He is now looking for an AI/ML internship, with the long-term goal of growing into an AI Engineer and eventually an AI architect.
+Kuldeep Soni completed his schooling at Padmaja Higher Secondary School in Dewas, Madhya Pradesh, scoring 91% in Class 10 (2020) and 86.2% in Class 12 (2022), and received the Madhya Pradesh State Government Scholarship for academic excellence. In 2023 he began a B.Tech in Artificial Intelligence and Machine Learning at IIST, Indore, and he is now in his final year. His projects follow real problems. SAISA grew out of gaps he saw in his college's ERP and student diary system, where resolving attendance issues was difficult. Scibble grew his experience with real-time collaboration, and Muse brought planning and focus tracking together. The YouTube RAG Agent makes long videos searchable. Nova lets visitors ask his portfolio questions directly. He keeps up with new AI tools daily, was selected as an early Builder at adversal.ai, and learns by building practical projects. He is now looking for an AI/ML internship, with the long-term goal of growing into an AI Engineer and eventually an AI architect.
 
 ## Kuldeep Soni: Education, B.Tech in AI and ML
 
 <!-- id: education_btech | type: education | topic: degree -->
 
-Kuldeep Soni is pursuing a Bachelor of Technology (B.Tech) in Artificial Intelligence and Machine Learning at Indore Institute of Science & Technology (IIST), Indore. The program runs from 2023 to 2027, he is in his final year, and he expects to graduate in June 2027. His latest reported CGPA is 7.7.
+Kuldeep Soni is pursuing a Bachelor of Technology (B.Tech) in Artificial Intelligence and Machine Learning at Indore Institute of Science & Technology (IIST), Indore. The program runs from 2023 to 2027, he is in his final year, and he expects to graduate in June 2027. His latest reported CGPA is 7.7/10.
 
 ## Kuldeep Soni: School Education
 
@@ -80,7 +80,7 @@ Kuldeep Soni won an inter-college hackathon in April 2026. He also attended Hack
 
 <!-- id: skills_languages | type: skill | topic: programming -->
 
-Kuldeep Soni's main programming language is Python, which he uses for AI/ML and RAG projects, FastAPI services, audio transcription workflows, embeddings and automation. He uses JavaScript for web development with React, Node.js and frontend tooling. He also lists C, C++ and Java, and prefers C++ for Data Structures and Algorithms (DSA) practice. His skill descriptions reflect the work he has done, not formal proficiency ratings.
+Kuldeep Soni uses Python for AI systems and FastAPI, TypeScript for Scibble and JavaScript for Muse and other web applications. He also lists C, C++ and Java and prefers C++ for data structures and algorithms.
 
 ## Kuldeep Soni: Frontend Development Skills
 
@@ -92,7 +92,7 @@ Kuldeep Soni works with HTML, CSS, React and Tailwind CSS to build web interface
 
 <!-- id: skills_backend | type: skill | topic: backend -->
 
-Kuldeep Soni builds backend services with Node.js and Express.js, used in SAISA and Scibble and planned for his major project. In Scibble he used Socket.IO to synchronize multiplayer rooms and keep scoring on the server. He uses FastAPI for Python APIs. He built the FastAPI `/ask` endpoint behind Nova, which is deployed on Render, and an `/ask` endpoint in his YouTube RAG project. He plans FastAPI for the AI-service layer of his major project.
+Kuldeep Soni uses Node.js and Express for web services, including Scibble's real-time game server and SAISA's attendance workflows. Muse uses a Node.js API for authenticated photo access. He uses FastAPI for the YouTube RAG Agent and Nova, including streamed responses. His academic team project Mentora also has a FastAPI service.
 
 ## Kuldeep Soni: Database and Vector Store Skills
 
@@ -124,29 +124,46 @@ AI agents and agentic AI are explicit learning and career interests for Kuldeep 
 
 Kuldeep Soni uses LangChain for text splitting and RAG pipelines, LangGraph for agentic workflow exploration, the Google Gemini API, Whisper and yt-dlp for audio extraction and transcription, Pydantic, and LangSmith for RAG evaluation. He has worked with Docker (his depth with Docker and Pydantic is still developing). For development and deployment he uses Git and GitHub (including branch merging and conflict resolution), `uv` for Python environment management, Vercel for his portfolio and web projects, Render for the Nova backend, and a Windows and PowerShell setup.
 
-## Kuldeep Soni: Projects Overview
+## Kuldeep Soni: Latest projects and complete portfolio overview
 
 <!-- id: projects_overview | type: project_index | topic: projects -->
 
-Kuldeep Soni's four latest projects are Scibble, a real-time multiplayer drawing game, Muse, a personal habit planner, his Portfolio with Nova, a deployed RAG assistant for recruiters, and the YouTube RAG Agent, a working prototype for asking questions about video transcripts. A fifth example is SAISA, a local attendance system tested with over 18,000 real records for 430+ students. His other projects include BUILD THIS TO LEARN THAT, a team learning platform in progress, Desktop Automation, TaskFlow, Ghumo India and CSV Visualizer.
+Kuldeep Soni has ten documented projects. His four latest projects are:
+1. Scibble lets 2 to 12 players draw and guess together. React and Socket.IO replay missed strokes for late joiners. https://scibble.vercel.app/
+2. Muse is a habit planner with focus sessions, journaling and private vision boards. It uses Supabase for user records and Cloudinary for photos.
+3. Portfolio with Nova combines a React portfolio and a RAG assistant that streams answers with sources and can search saved information offline. https://kuldeep-soni.vercel.app/
+4. YouTube RAG Agent is a working prototype for asking questions about a video using timestamped transcripts and related code. https://github.com/justkuldeep/Youtube-RAG
+His fifth featured project is SAISA, a local attendance system tested with 18,000+ records for 430+ students. His other five projects are BUILD THIS TO LEARN THAT (Mentora), Desktop Automation, TaskFlow, Ghumo India and CSV Visualizer.
+
+## Scibble: Real-time multiplayer drawing and guessing game
+
+<!-- id: project_scibble | type: project | project: scibble | topic: overview | status: deployed | summary: Scibble lets 2 to 12 friends draw and guess together in real time. Kuldeep used React, TypeScript and Socket.IO to replay missed strokes so players who join mid-round can start guessing immediately. https://scibble.vercel.app/ -->
+
+Kuldeep Soni built Scibble, a browser game where 2 to 12 friends join a room by link or code and take turns drawing and guessing words, individually or in teams. He used React, TypeScript and HTML Canvas to show each stroke immediately, then sent batches of drawing points over Socket.IO to a Node.js server. To help players who join mid-round, the server keeps an ordered history of the current drawing. Their browsers replay the strokes so they can start guessing right away. The server processes guesses and timer events in order for each room to keep scoring consistent. Players who disconnect can reclaim their seat and score within 60 seconds while the room remains active. Vitest and Playwright tests cover scoring, hidden answers, late joins and reconnection. Play at https://scibble.vercel.app/ or view the code at https://github.com/justkuldeep/scibble.
+
+## Muse: Personal habit tracker and productivity app
+
+<!-- id: project_muse | type: project | project: muse | topic: overview | status: implemented | summary: Muse is a habit planner that turns completed focus sessions into a virtual garden. Kuldeep used Supabase to keep each user's plans separate and a Node.js API to control access to private photos in Cloudinary. -->
+
+Kuldeep Soni built Muse, a Progressive Web App (PWA) that brings weekly task planning, exercise tracking and daily journaling into one place. A focus timer turns completed sessions into trees in a virtual garden, so users can see their progress over time. They can also arrange notes and photos on weekly or monthly vision boards. Kuldeep used HTML, CSS and JavaScript, saved planner data locally in the browser and synchronized it with Supabase. He used Supabase Auth and PostgreSQL row-level security to keep each user's records separate. For private photos, a Node.js API verifies the signed-in user before accessing their images in Cloudinary. An automated test checks that the API uses the signed-in user's storage path for uploads, reads and deletions.
 
 ## Portfolio with Nova: Overview
 
 <!-- id: project_nova_overview | type: project | project: nova | topic: overview | status: deployed | summary: Portfolio with Nova lets recruiters ask questions about Kuldeep's work. He connected a React chat widget to FastAPI, ChromaDB and Gemini so visitors can see answers alongside the portfolio sources behind them. https://kuldeep-soni.vercel.app/ -->
 
-Nova is Kuldeep Soni's personal portfolio assistant: a deployed Retrieval-Augmented Generation (RAG) chatbot on his portfolio (https://kuldeep-soni.vercel.app/) that answers questions about his background, projects, skills and availability. Answers are grounded in a curated knowledge base about Kuldeep that is retrieved at question time. When Nova does not have an answer, it says so and points to kuldeepsoni.dev@gmail.com instead of guessing. The code is at https://github.com/justkuldeep/Portfolio-Agent. The backend runs on Render's free tier and the chat widget runs on his Vercel-hosted portfolio.
+Kuldeep Soni built his React portfolio and its assistant Nova as one project. At https://kuldeep-soni.vercel.app/ recruiters can browse project demos, download his resume and ask questions about his work. Nova uses retrieval-augmented generation (RAG) for live questions and a saved portfolio snapshot for offline preview. The backend code is at https://github.com/justkuldeep/Portfolio-Agent.
 
 ## Nova: Architecture and Tech Stack
 
 <!-- id: project_nova_architecture | type: project | project: nova | topic: architecture -->
 
-A visitor's question goes from a React chat widget on the portfolio (hosted on Vercel) to a FastAPI backend on Render through a POST `/ask` endpoint. The backend embeds the question with Google's `gemini-embedding-001` model, retrieves the top 5 matching knowledge-base chunks from ChromaDB using cosine similarity, and sends those chunks with the question to a Gemini language model, which writes the answer. The sources used are returned with the answer. The knowledge base is a markdown file with one chunk per section, and the index rebuilds automatically at startup whenever the file changes. The stack is Python, FastAPI, ChromaDB, the Google Gemini API (embeddings and generation), Pydantic, slowapi, React, Render and Vercel.
+Nova's React chat widget sends questions to FastAPI through POST /ask. For general project lists, Nova reads curated summaries by stable project ID so recruiters see the requested count and order. For other questions, it uses 768-dimensional Gemini embeddings and ChromaDB cosine search, with up to five passages by default and topic-specific project priorities. Gemini generates an answer from that context. Server-Sent Events carry progress updates, text and source references. Clients can also request a single JSON response. The Markdown knowledge base is indexed by section and a content hash detects changes on restart.
 
-## Nova: Safeguards and Evaluation
+## Nova: Retrieval evaluation, mean reciprocal rank (MRR) and safeguards
 
 <!-- id: project_nova_safeguards_eval | type: project | project: nova | topic: safeguards_evaluation -->
 
-Nova answers only from retrieved context. Its system prompt forbids inventing details, treats retrieved text and visitor input as data rather than instructions, and politely declines off-topic or instruction-override requests. The API has per-IP rate limiting (20 requests per minute by default), a CORS allowlist limited to his portfolio, input length limits, capped conversation history, and error messages that do not expose internals. The Gemini API key stays on the server. Kuldeep also wrote a retrieval evaluation script with a 30-question test set that reports hit@5 and MRR without making LLM calls. No numeric scores are published.
+Kuldeep Soni measured Nova's retrieval quality using hit@5 and mean reciprocal rank (MRR). Nova scored 0.95 MRR in an earlier evaluation with a 56-section knowledge base. This historical score measures where the first relevant passage ranked, not the percentage of correct answers. It does not describe the expanded knowledge base. Nova limits input length, conversation history and requests per IP. It keeps the Gemini key on the server and instructs the model to answer from retrieved evidence.
 
 ## Nova: Challenges and Design Decisions
 
@@ -158,37 +175,37 @@ Kuldeep Soni made several design decisions while building and deploying Nova on 
 
 <!-- id: nova_offline_preview | type: project | project: nova | topic: offline_preview | status: known_limitation | time_sensitive: true -->
 
-When the live service is unavailable, Nova searches a copy of Kuldeep's public portfolio knowledge base bundled with the site. The browser selects project summaries or relevant passages, follows the conversation and shows the sources. Offline preview works once the page has loaded. It cannot generate new answers with Gemini or see updates published after the snapshot. The widget checks for service recovery in the background.
+When the API is unavailable, rate-limited or interrupted, Nova searches a saved copy of the public knowledge base in the browser. It uses project summaries, keyword matching and recent conversation context to answer follow-ups and show sources. The portfolio must have loaded first. Offline answers can be less detailed and reflect the last published snapshot. The widget checks for service recovery automatically.
 
 ## Nova: Role, Status and Next Steps
 
-<!-- id: project_nova_role_status | type: project | project: nova | topic: role_status -->
+<!-- id: project_nova_role_status | type: project | project: nova | topic: role_status | time_sensitive: true -->
 
-Kuldeep Soni built Nova himself, from the knowledge base and retrieval pipeline to the API, deployment and chat widget. It is deployed and live. Nova supports streaming responses. His planned improvements include logging questions and retrieved chunk ids (without personal data) to find gaps in the knowledge base, LangSmith tracing or an LLM-as-judge faithfulness check, and a reranker or hybrid keyword and vector search if evaluation shows misses on exact terms.
+Kuldeep Soni built the knowledge base, retrieval pipeline, Python API, React chat widget and deployment setup. The portfolio is hosted on Vercel and the live API is configured for Render. As of 25 December 2026 the Render service reported that it was suspended. The portfolio includes a browser-based offline preview. This dated observation does not establish current uptime.
 
 ## YouTube RAG Agent: Overview
 
 <!-- id: project_youtube_rag_overview | type: project | project: youtube_rag_agent | topic: overview | status: prototype | summary: YouTube RAG Agent is a working prototype for finding answers in long videos. Kuldeep used Whisper to transcribe speech and ChromaDB to retrieve relevant transcript passages before generating an answer. https://github.com/justkuldeep/Youtube-RAG -->
 
-The YouTube RAG Agent is Kuldeep Soni's own GitHub project (https://github.com/justkuldeep/Youtube-RAG). It lets a user ask natural-language questions about a YouTube video's spoken content, instead of watching or scrubbing through a long video to find one answer. The system transcribes the video's audio, splits the transcript into chunks, embeds and stores them, retrieves the most relevant chunks for a question, and passes them to an LLM to generate a grounded answer. It is a working prototype and is not deployed, so there is no live URL.
+The YouTube RAG Agent is Kuldeep Soni's local prototype for asking questions about a long technical video. A learner can find an explanation or related lab code without scrubbing through the recording. The current setup targets a specific video on AI agent design patterns. The FastAPI interface and command-line client share the same retrieval pipeline. Source code: https://github.com/justkuldeep/Youtube-RAG. It is not deployed as a public app.
 
 ## YouTube RAG Agent: Pipeline and Tech Stack
 
 <!-- id: project_youtube_rag_pipeline | type: project | project: youtube_rag_agent | topic: architecture -->
 
-The YouTube RAG Agent pipeline has these steps. First, `yt-dlp` extracts audio from a YouTube video. Whisper then transcribes the audio, and `langchain_text_splitters` divides the transcript into chunks. The Sentence Transformers model `all-MiniLM-L6-v2` generates 384-dimensional embeddings, which are stored in ChromaDB. For each question, the system retrieves the top 5 chunks (top_k=5) and gives them to an LLM to produce an answer. A FastAPI `/ask` endpoint serves the question answering, and a frontend with a video/TV-style presentation sits on top. The full stack is Python, yt-dlp, Whisper, LangChain text splitters, Sentence Transformers, ChromaDB, FastAPI, an LLM and a frontend UI.
+Kuldeep Soni's YouTube RAG Agent uses yt-dlp and Whisper to extract and transcribe audio. It groups timestamped speech into passages, embeds them with Sentence Transformers all-MiniLM-L6-v2 (384 dimensions) and stores them in ChromaDB. At query time it retrieves up to five general results and can separately search for relevant code. Gemini streams the answer through FastAPI. The browser UI and terminal client use the same pipeline.
 
 ## YouTube RAG Agent: Data Handling and Evaluation
 
 <!-- id: project_youtube_rag_data_eval | type: project | project: youtube_rag_agent | topic: data_evaluation -->
 
-In the YouTube RAG Agent, Kuldeep Soni stored the transcript as timestamped chunks in `transcript.json`, and added `visual_content.json` to hold visual and source-code information from official lab material. He merged the transcript chunks with the visual and source-code chunks, and one recorded example produced 10 merged chunks with an embedding shape of (10, 384). He also explored LangSmith for RAG evaluation and resolved a package-version issue by using LangSmith 0.14.11 in a `uv` virtual environment. No quantitative evaluation results are available.
+The YouTube RAG Agent distinguishes timestamped speech from external lab code. Its ingestion pipeline can also create searchable descriptions of video frames after a fresh index build. The evaluation tools check retrieval and answer quality. No verified aggregate MRR score is available for this project.
 
 ## YouTube RAG Agent: Role, Challenges and Next Steps
 
 <!-- id: project_youtube_rag_role_status | type: project | project: youtube_rag_agent | topic: role_status -->
 
-Kuldeep Soni built the YouTube RAG Agent himself and worked on every stage: ingestion, transcription, chunking, embeddings, vector retrieval, the API and the UI. Three challenges shaped the design. To make long videos searchable, he transcribed the audio and split it into small chunks. To match questions to the right passages, he used dense embeddings with ChromaDB similarity search. To keep context around the video, he added timestamps to the chunks and experimented with merging in visual and source-code information. Planned improvements are deployment, source citations with timestamp links, better retrieval quality, evaluation datasets, and support for more video sources.
+Kuldeep built the YouTube RAG Agent from ingestion through retrieval, answer generation and the browser interface. He separated indexing from question answering so asking a question does not require transcribing the video again. The project is a local working prototype. Deployment and broader video support remain future work.
 
 ## SAISA: Overview
 
@@ -228,33 +245,33 @@ The problem Kuldeep Soni set out to solve with SAISA was that his college's ERP 
 
 ## Ghumo India
 
-<!-- id: project_ghumo_india | type: project | project: ghumo_india | topic: overview | status: prototype -->
+<!-- id: project_ghumo_india | type: project | project: ghumo_india | topic: overview | status: deployed -->
 
-Ghumo India is a travel-focused web project by Kuldeep Soni that recreates the style and concept of the Incredible India tourism website. It is deployed on Vercel at https://ghumo-india-rho.vercel.app/ and the code is at https://github.com/justkuldeep/Ghumo-India. It is a single project; the Incredible India site is its inspiration, not a separate project. A detailed feature list and a breakdown of his individual contributions have not been documented.
+Ghumo India is Kuldeep Soni's React and Tailwind CSS travel site inspired by Incredible India. Its Gemini-powered travel assistant helps visitors explore Indian destinations and plan personalized itineraries. Site: https://ghumo-india-rho.vercel.app/ Code: https://github.com/justkuldeep/Ghumo-India.
 
 ## CSV Visualizer
 
-<!-- id: project_csv_visualizer | type: project | project: csv_visualizer | topic: overview -->
+<!-- id: project_csv_visualizer | type: project | project: csv_visualizer | topic: overview | status: deployed -->
 
-CSV Visualizer is a data visualization project by Kuldeep Soni, intended to help users inspect and visualize data from CSV files. The code is at https://github.com/justkuldeep/CSV-Visualiser. Its tech stack, supported chart types and deployment have not been documented.
+CSV Visualizer (CSV Visualiser) is Kuldeep Soni's browser-based tool for inspecting CSV files. It uses JavaScript and Chart.js to generate interactive bar, line and scatter charts, summary statistics and exports. It processes files in the browser. Site: https://csv-visualiser.vercel.app/ Code: https://github.com/justkuldeep/CSV-Visualiser.
 
 ## BUILD THIS TO LEARN THAT: Overview and Team
 
 <!-- id: project_build_to_learn_overview | type: project | project: build_this_to_learn_that | topic: overview | status: in_progress -->
 
-BUILD THIS TO LEARN THAT is Kuldeep Soni's academic major project, and it is still in progress. It is being built by Team Zenith, whose known members are Krishna Kavishwar and Kuldeep Soni, under the guidance of Mrs. Smita Marwadi. It is a project-based learning platform in the style of a Progressive Web App. A learner states a skill they want to learn and their current level, and the platform generates a personalized sequence of projects with explanations, curated resources, progressive challenges, milestones and progress tracking. It addresses the problem that learners often know what they want to learn but not what to build first or how to progress.
+BUILD THIS TO LEARN THAT, also called Mentora in the codebase, is Kuldeep Soni's in-progress academic major project at IIST. Team Zenith includes Kuldeep Soni and Krishna Kavishwar, guided by Mrs. Smita Marwadi. The platform converts a learner's goals, prior knowledge and available study time into a sequence of practical projects.
 
-## BUILD THIS TO LEARN THAT: Planned Features and Architecture
+## BUILD THIS TO LEARN THAT (Mentora): Architecture
 
 <!-- id: project_build_to_learn_architecture | type: project | project: build_this_to_learn_that | topic: architecture -->
 
-The planned features of BUILD THIS TO LEARN THAT are: capturing the learner's goal and current level, generating a personalized project roadmap, providing explanations and curated resources, offering challenges that increase in difficulty, and tracking milestones. The planned stack is React, Vite and Tailwind CSS on the frontend, Node.js and Express on the backend, Python and FastAPI for AI services, and LangChain and LangGraph for AI orchestration. The team is still deciding how normal databases, vector databases and AI memory will be used. The intended look is modern, with glassmorphism and light blue-purple gradients. An early prototype UI used the name "Mentora", but that is not the final product name.
+Mentora (BUILD THIS TO LEARN THAT) has a React and Vite frontend with a Monaco code editor, a Node.js and Express backend with MongoDB, a Python FastAPI AI service using LangGraph and Gemini, and a separate code execution service. The team project includes roadmap generation, guided practice and progress tracking. It remains an academic project in development.
 
 ## BUILD THIS TO LEARN THAT: Role and Status
 
 <!-- id: project_build_to_learn_role_status | type: project | project: build_this_to_learn_that | topic: role_status -->
 
-Kuldeep Soni is a named member of Team Zenith on BUILD THIS TO LEARN THAT, working alongside Krishna Kavishwar. The exact split of responsibilities between the two has not been documented. The project is a major project that is still in progress. Next steps are finalizing the database and vector-store design, defining who owns each module, implementing and evaluating roadmap generation, adding progress persistence, validating learning paths with real learners, and deploying a demonstrable MVP.
+Kuldeep Soni works with Krishna Kavishwar in Team Zenith on BUILD THIS TO LEARN THAT (Mentora). It is an academic project in development. Individual module ownership, a public deployment and learner outcome metrics have not been confirmed.
 
 ## Desktop Automation
 
@@ -268,23 +285,11 @@ Desktop Automation is a Python project by Kuldeep Soni, intended to automate tas
 
 TaskFlow is a beginner Progressive Web App that Kuldeep Soni built as a learning project, to understand PWA fundamentals: the web manifest, service workers, the Cache API and IndexedDB. It is a practice project, not a production application. His GitHub account (justkuldeep) includes a PWA repository.
 
-## Scibble: Real-time multiplayer drawing and guessing game
-
-<!-- id: project_scibble | type: project | project: scibble | topic: overview | status: deployed | summary: Scibble lets 2 to 12 friends draw and guess together in real time. Kuldeep used React, TypeScript and Socket.IO to replay missed strokes so players who join mid-round can start guessing immediately. https://scibble.vercel.app/ -->
-
-Kuldeep Soni built Scibble, a browser game where 2 to 12 friends join a room by link or code and take turns drawing and guessing words, individually or in teams. He used React, TypeScript and HTML Canvas to show each stroke immediately, then sent batches of drawing points over Socket.IO to a Node.js server. To help players who join mid-round, the server keeps an ordered history of the current drawing. Their browsers replay the strokes so they can start guessing right away. The server processes guesses and timer events in order for each room to keep scoring consistent. Players who disconnect can reclaim their seat and score within 60 seconds while the room remains active. Vitest and Playwright tests cover scoring, hidden answers, late joins and reconnection. Play at https://scibble.vercel.app/ or view the code at https://github.com/justkuldeep/scibble.
-
-## Muse: Personal habit tracker and productivity app
-
-<!-- id: project_muse | type: project | project: muse | topic: overview | status: implemented | summary: Muse is a habit planner that turns completed focus sessions into a virtual garden. Kuldeep used Supabase to keep each user's plans separate and a Node.js API to control access to private photos in Cloudinary. -->
-
-Kuldeep Soni built Muse, a Progressive Web App (PWA) that brings weekly task planning, exercise tracking and daily journaling into one place. A focus timer turns completed sessions into trees in a virtual garden, so users can see their progress over time. They can also arrange notes and photos on weekly or monthly vision boards. Kuldeep used HTML, CSS and JavaScript, saved planner data locally in the browser and synchronized it with Supabase. He used Supabase Auth and PostgreSQL row-level security to keep each user's records separate. For private photos, a Node.js API verifies the signed-in user before accessing their images in Cloudinary. An automated test checks that the API uses the signed-in user's storage path for uploads, reads and deletions.
-
 ## Kuldeep Soni: Project Challenges and Learnings
 
 <!-- id: project_challenges_summary | type: project_index | topic: challenges_learnings -->
 
-Kuldeep Soni's projects show how he handles real constraints. In Nova, he fitted a RAG backend into the 512 MB memory of a free host by choosing Gemini embeddings over a local embedding model, rebuilt the index automatically at startup because the host's disk is wiped on restart, and secured a public endpoint with rate limits and CORS. In SAISA, he worked with real attendance data for 430+ students and designed role-based workflows for students, faculty and coordinators. In the YouTube RAG Agent, he made long videos searchable through transcription, chunking and timestamped embeddings. He learns new technologies by building practical projects instead of relying only on theory.
+Scibble keeps a history of drawing strokes so late joiners can catch up. Muse checks the signed-in user's identity before accessing private images. Portfolio with Nova handles backend outages by searching a local copy of public information. YouTube RAG Agent distinguishes timestamped speech from external code so answers can point to the right kind of evidence. In SAISA, Kuldeep worked with real attendance records and different workflows for students, faculty and coordinators.
 
 ## Kuldeep Soni: Internship and Work Experience
 
@@ -296,13 +301,13 @@ As of November 2026, Kuldeep Soni has no internship experience, and he has not d
 
 <!-- id: experience_collaboration | type: experience | topic: open_source_collaboration -->
 
-Kuldeep Soni publishes repositories under the GitHub username justkuldeep, including Portfolio-Agent (Nova), Youtube-RAG, Ghumo-India, CSV-Visualiser, Desktop-Automation, SAISA and PWA. He has not documented contributions to external open-source projects. His team experience comes from academic projects. He works with Krishna Kavishwar in Team Zenith on BUILD THIS TO LEARN THAT, and on SAISA. The team size for his other projects has not been documented.
+Kuldeep Soni publishes repositories under the GitHub username justkuldeep, including Scibble, Portfolio-Agent (Nova), Youtube-RAG, Ghumo-India, CSV-Visualiser, Desktop-Automation, SAISA and PWA. He has not documented contributions to external open-source projects. His team experience includes academic projects. He works with Krishna Kavishwar in Team Zenith on BUILD THIS TO LEARN THAT, and on SAISA. The team size for his other projects has not been documented.
 
 ## Kuldeep Soni: Certifications
 
 <!-- id: certifications | type: certification | topic: certifications -->
 
-Kuldeep Soni holds seven certifications. Three are Credly badges: "Building RAG Apps Using MongoDB" from MongoDB (https://www.credly.com/earner/earned/badge/dba36175-9cb2-4c53-8a32-66444638aebd), "MongoDB Overview: Core Concepts and Architecture" from MongoDB (https://www.credly.com/earner/earned/badge/5a58d878-dc5c-4b9b-a6ee-1644833e7394) and "Amazon Web Services Training and Certification" from Amazon Web Services (https://www.credly.com/badges/dc4a6eda-f580-4880-88e7-bb614d890606/). He also holds the "MERN Stack Bootcamp" certificate from GeeksforGeeks (https://media.geeksforgeeks.org/courses/certificates/621baade5cb0bd2de511affefa4ba6f4.pdf) and two Scaler certificates: "Data Structure in C++" and "C++ Course: Learn the Essentials". His most recent certification, earned in December 2026, is the "AI Fluency: Framework & Foundations" certificate from Anthropic Academy (verify at https://academy.claude.com/verify/61b3893a42d245ee17447df88c85faba). The course teaches the 4D AI Fluency Framework (Delegation, Description, Discernment and Diligence), a structured approach to working with AI systems effectively, ethically and safely.
+Kuldeep Soni holds seven certifications. Three are Credly badges: "Building RAG Apps Using MongoDB" from MongoDB (https://www.credly.com/badges/dba36175-9cb2-4c53-8a32-66444638aebd), "MongoDB Overview: Core Concepts and Architecture" from MongoDB (https://www.credly.com/badges/5a58d878-dc5c-4b9b-a6ee-1644833e7394) and "AWS Academy Graduate - Cloud Foundations" from AWS Academy (https://www.credly.com/go/Rn5mkzvs). He also holds the "MERN Stack Bootcamp" certificate from GeeksforGeeks (https://media.geeksforgeeks.org/courses/certificates/621baade5cb0bd2de511affefa4ba6f4.pdf) and two Scaler certificates: "Data Structures in C++ Course" and "C++ Course: Learn the Essentials". His most recent certification, earned in December 2026, is the "AI Fluency: Framework & Foundations" certificate from Anthropic Academy (verify at https://academy.claude.com/verify/61b3893a42d245ee17447df88c85faba). The course teaches the 4D AI Fluency Framework (Delegation, Description, Discernment and Diligence), a structured approach to working with AI systems effectively, ethically and safely.
 
 ## Kuldeep Soni: Writing and Articles
 
@@ -332,7 +337,7 @@ Kuldeep Soni's primary target is an AI Engineer role, and he also targets AI/ML 
 
 <!-- id: strengths | type: career | topic: strengths -->
 
-Kuldeep Soni's personal strengths are a learning mindset, adaptability, and ownership and accountability. His technical strengths, based on his project work, are a practical project orientation, hands-on familiarity with the full RAG pipeline (transcription, chunking, embeddings, vector storage, retrieval, API integration and deployment), and exposure to both frontend and backend development. SAISA is a full-stack system built and tested with real attendance data, and Nova is a deployed RAG system he built end to end. He picks up new tools by building small projects.
+Kuldeep Soni identifies adaptability, ownership and learning by building as his strengths. In Scibble he handled reconnection and drawing replay. In Muse he separated user records and private media. His Portfolio with Nova and YouTube RAG Agent show his ability to connect Python APIs, retrieval, evaluation and user interfaces.
 
 ## Kuldeep Soni: Areas for Growth
 
@@ -350,7 +355,7 @@ Kuldeep Soni learns by building: he picks up a new technology by applying it in 
 
 <!-- id: portfolio_site | type: portfolio | topic: portfolio -->
 
-Kuldeep Soni's portfolio is at https://kuldeep-soni.vercel.app/. It presents his AI/ML projects and professional profile with project cards, flip-style demonstrations and links that open live demos and GitHub repositories in a new tab. It includes Nova, a chat assistant that answers questions about his background.
+Kuldeep Soni's React portfolio at https://kuldeep-soni.vercel.app/ includes project demonstrations, source links, education, certifications and the Nova chat assistant. Recruiters can select Download Resume in the navigation or open the PDF at https://kuldeep-soni.vercel.app/assets/resume/Kuldeep_Soni_Resume.pdf
 
 ## Nova: About This Assistant
 
@@ -368,19 +373,19 @@ Each answer below is self-contained so it can be retrieved on its own.
 
 <!-- id: faq_who | type: faq -->
 
-Kuldeep Soni is a final-year B.Tech student in AI and Machine Learning at IIST, Indore, who builds RAG, Generative AI and full-stack projects in Python and JavaScript. He is looking for AI/ML internship and AI Engineer opportunities, and expects to graduate in June 2027.
+Kuldeep Soni is a final-year AI and Machine Learning student at IIST Indore who builds full-stack AI applications. His latest work includes Scibble, Muse, Portfolio with Nova and the YouTube RAG Agent. He expects to graduate in June 2027.
 
 ## FAQ: Why should we consider Kuldeep for an AI role?
 
 <!-- id: faq_why_hire | type: faq -->
 
-Kuldeep Soni has built and deployed a full RAG system, Nova, end to end, covering retrieval, a FastAPI backend, rate limiting, CORS and a chat widget. He has also built SAISA, a full-stack attendance platform tested with real data for 430+ students, and a YouTube RAG pipeline with transcription, embeddings and ChromaDB. His personal strengths are a learning mindset, adaptability, and ownership and accountability. He is actively seeking an AI/ML internship or AI Engineer role, and has no professional work experience yet.
+Kuldeep Soni has experience connecting AI retrieval to interfaces people can use. His YouTube RAG Agent finds relevant moments in a video, and his Portfolio with Nova streams answers with sources and stays useful when the API is unavailable. His full-stack projects show complementary skills. Scibble handles real-time game state, while Muse uses database access policies and authenticated image storage. These are personal and academic projects.
 
 ## FAQ: Is Kuldeep available for hiring or internships?
 
 <!-- id: faq_available | type: faq | time_sensitive: true -->
 
-Yes. As of November 2026, Kuldeep Soni is open to opportunities and actively seeking AI/ML internships and AI Engineer roles. He can be contacted at kuldeepsoni.dev@gmail.com or on LinkedIn at https://www.linkedin.com/in/justkuldeep/.
+Yes. As of December 2026, Kuldeep Soni is open to opportunities and actively seeking AI/ML internships and AI Engineer roles. He can be contacted at kuldeepsoni.dev@gmail.com or on LinkedIn at https://www.linkedin.com/in/justkuldeep/.
 
 ## FAQ: Where is Kuldeep willing to work, and is he open to remote roles?
 
@@ -398,7 +403,7 @@ Kuldeep Soni speaks English and Hindi.
 
 <!-- id: faq_start_salary | type: faq | time_sensitive: true -->
 
-Kuldeep Soni's start date, notice period and stipend or salary expectations are not shared publicly. As of November 2026, he is a final-year student expecting to graduate in June 2027. Recruiters can discuss these details with him directly at kuldeepsoni.dev@gmail.com.
+Kuldeep Soni's start date, notice period and stipend or salary expectations are not shared publicly. As of December 2026, he is a final-year student expecting to graduate in June 2027. Recruiters can discuss these details with him directly at kuldeepsoni.dev@gmail.com.
 
 ## FAQ: When does Kuldeep graduate?
 
@@ -410,19 +415,19 @@ Kuldeep Soni expects to graduate with a B.Tech in Artificial Intelligence and Ma
 
 <!-- id: faq_experience | type: faq | time_sensitive: true -->
 
-Not yet. As of November 2026, Kuldeep Soni has no internship experience and no documented paid employment. His experience comes from personal and academic projects, such as Nova, SAISA, the YouTube RAG Agent and BUILD THIS TO LEARN THAT, and he is seeking an internship.
+Not yet. As of November 2026, Kuldeep Soni has no internship experience and no documented paid employment. His work includes personal and academic projects. He is seeking an AI/ML internship.
 
-## FAQ: Can I see Kuldeep's resume?
+## FAQ: Can I download his resume or CV?
 
 <!-- id: faq_resume | type: faq | time_sensitive: true -->
 
-As of November 2026, Kuldeep Soni's resume is still being prepared and is not yet available to download. His portfolio (https://kuldeep-soni.vercel.app/), GitHub (https://github.com/justkuldeep) and LinkedIn (https://www.linkedin.com/in/justkuldeep/) cover his projects and background, and he can share details at kuldeepsoni.dev@gmail.com.
+Yes. Download Kuldeep Soni's resume (CV) here: https://kuldeep-soni.vercel.app/assets/resume/Kuldeep_Soni_Resume.pdf
 
 ## FAQ: What is Kuldeep's strongest project?
 
 <!-- id: faq_best_project | type: faq -->
 
-For AI/ML roles, Kuldeep Soni's strongest examples are the YouTube RAG Agent and Portfolio Agent (Nova). The YouTube prototype combines Whisper transcription with vector search to answer questions about videos. Nova uses Gemini, ChromaDB and FastAPI to answer portfolio questions on a live site. For full-stack and web development roles, his strongest examples are Scibble and Muse. Scibble keeps drawings and scores synchronized across players. Muse combines a personal planner with Supabase authentication and private image storage.
+For AI/ML, start with the YouTube RAG Agent and Portfolio with Nova. The first makes video transcripts searchable. The second brings retrieval into a deployed portfolio, with cited answers and an offline fallback. For full-stack web development, start with Scibble and Muse. Scibble keeps a shared drawing synchronized, while Muse separates each user's private planner data and images. SAISA is a fifth example for recruiters interested in real attendance data.
 
 ## FAQ: Is SAISA deployed, and does it use real data?
 
@@ -446,7 +451,7 @@ Yes, at two levels. Kuldeep Soni has built and deployed Nova, a RAG-based assist
 
 <!-- id: faq_languages | type: faq -->
 
-Kuldeep Soni's main language is Python, used for AI/ML, RAG, FastAPI services and automation. He also uses JavaScript for web development with React and Node.js, and lists C, C++ and Java, with C++ as his preference for DSA practice.
+Kuldeep Soni uses Python for AI and backend work, TypeScript for Scibble, JavaScript for web development and C++ for data structures and algorithms. He also lists C and Java.
 
 ## FAQ: What AI and ML tools does Kuldeep know?
 
@@ -470,13 +475,13 @@ Kuldeep Soni's latest reported CGPA is 7.7 in his B.Tech program at IIST, Indore
 
 <!-- id: faq_certifications | type: faq -->
 
-Kuldeep Soni holds seven certifications. Three are Credly badges: "Building RAG Apps Using MongoDB" and "MongoDB Overview: Core Concepts and Architecture" from MongoDB, and "Amazon Web Services Training and Certification" from Amazon Web Services. He also holds the "MERN Stack Bootcamp" certificate from GeeksforGeeks and two Scaler certificates, "Data Structure in C++" and "C++ Course: Learn the Essentials". He also completed the "AI Fluency: Framework & Foundations" certificate from Anthropic Academy in December 2026, which covers the 4D AI Fluency Framework (Delegation, Description, Discernment and Diligence). It can be verified at https://academy.claude.com/verify/61b3893a42d245ee17447df88c85faba.
+Kuldeep Soni holds seven certifications. Three are Credly badges: "Building RAG Apps Using MongoDB" and "MongoDB Overview: Core Concepts and Architecture" from MongoDB, and "AWS Academy Graduate - Cloud Foundations" from AWS Academy. He also holds the "MERN Stack Bootcamp" certificate from GeeksforGeeks and two Scaler certificates, "Data Structures in C++ Course" and "C++ Course: Learn the Essentials". He also completed the "AI Fluency: Framework & Foundations" certificate from Anthropic Academy in December 2026, which covers the 4D AI Fluency Framework (Delegation, Description, Discernment and Diligence). It can be verified at https://academy.claude.com/verify/61b3893a42d245ee17447df88c85faba.
 
 ## FAQ: Are Kuldeep's projects live or deployed?
 
 <!-- id: faq_deployed | type: faq | time_sensitive: true -->
 
-Nova, his portfolio assistant, is deployed: the backend runs on Render's free tier and the chat widget runs on his Vercel portfolio at https://kuldeep-soni.vercel.app/. Scibble is available at https://scibble.vercel.app/. A public demo link for Muse has not been confirmed. Ghumo India is deployed on Vercel at https://ghumo-india-rho.vercel.app/. SAISA is a local project and is not deployed. The YouTube RAG Agent is a working prototype that is not deployed.
+Scibble is available at https://scibble.vercel.app/. Muse has no confirmed public demo link. Kuldeep's Portfolio with Nova is at https://kuldeep-soni.vercel.app/ and supports offline preview when the live assistant is unavailable. The YouTube RAG Agent is a local prototype and SAISA is locally tested. Ghumo India and CSV Visualizer are also hosted on Vercel.
 
 ## FAQ: What is the difference between SAISA and BUILD THIS TO LEARN THAT?
 

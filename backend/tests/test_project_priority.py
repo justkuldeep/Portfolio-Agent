@@ -60,6 +60,19 @@ class ProjectPriorityTests(unittest.TestCase):
         self.assertEqual(rag.select_projects("What about full stack?", previous).ids, rag.WEB_PROJECTS)
         self.assertEqual(rag.select_projects("List those projects", previous).ids, rag.AI_PROJECTS)
 
+    def test_recruiter_facts(self):
+        self.assertEqual(rag.select_projects("Does he know Docker?", []).ids, ("skills_frameworks_tools",))
+        for question in ["Where is his résumé PDF?", "Share his CV", "Download resume"]:
+            passages = rag.retrieve(self.collection, question, [], k=2)
+            self.assertEqual([p["id"] for p in passages], ["faq_resume", "resume_status"])
+            for p in passages:
+                self.assertIn("https://kuldeep-soni.vercel.app/assets/resume/Kuldeep_Soni_Resume.pdf", p["text"])
+        nova = rag.retrieve(self.collection, "Which project achieved 0.95 MRR?", [], k=1)[0]
+        self.assertIn("Nova scored 0.95 MRR", nova["text"])
+        video = rag.retrieve(self.collection, "YouTube RAG MRR?", [], k=1)[0]
+        self.assertEqual(video["id"], "project_youtube_rag_data_eval")
+        self.assertNotIn("0.95", video["text"])
+
     def test_recruiter_answers_match_in_json_and_stream(self):
         import json
         import os
